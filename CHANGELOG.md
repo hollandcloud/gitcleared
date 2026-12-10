@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.3
+
+### Changed
+
+- **The App Store version no longer opens a browser from the connect screen.**
+  App Review turned down 0.4.2 because *Create a token on GitHub…* opened
+  Safari from what it read as a sign-in screen. That version now says where the
+  token page is and offers *Copy the token page link* instead. The version on
+  GitHub keeps the button that opens the page.
+
 ## 0.4.2
 
 ### Fixed
