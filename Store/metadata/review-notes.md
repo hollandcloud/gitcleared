@@ -53,6 +53,13 @@ WHY THERE IS NO "USE MY GH CLI LOGIN" BUTTON. The version on GitHub can import
 a login from GitHub's command-line tool. This version runs in the App Sandbox,
 which does not allow that, so a pasted token is the only way to sign in.
 
+NO ACCOUNT, NO SIGN-IN PAGE. GitCleared has no accounts of its own and no
+sign-in or registration flow. It stores a GitHub personal access token that the
+user pastes in, in the login Keychain. The connect screen does not open a
+browser: "Copy the token page link" only copies the address of GitHub's
+new-token page to the clipboard. "Disconnect and forget token", in Settings,
+deletes the stored token.
+
 The app talks only to api.github.com. It has no server of its own, no
 analytics and no advertising.
 

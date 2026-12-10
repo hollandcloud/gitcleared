@@ -25,8 +25,9 @@ Command-Q while the panel is open.
 
 **The App Store version has no "Use my gh CLI login" button.** It runs in the
 App Sandbox, which does not let it read a login from GitHub's command-line
-tool. Paste a personal access token instead — *Create a token on GitHub…* opens
-the right page with the scope selected.
+tool. Paste a personal access token instead. It doesn't open GitHub for you:
+*Copy the token page link* puts the new-token page, with the scope selected, on
+the clipboard to paste into your browser.
 
 **A pull request with green checks has no Merge button.** GitCleared only
 offers Merge when GitHub would accept it. The row says why it isn't: *needs

@@ -101,7 +101,9 @@ A tower needs to know who is calling. GitCleared needs a GitHub token with the
   opens the new-token page with the scope already selected.
 
 The Mac App Store version only offers the second. It runs in the App Sandbox,
-which lets it neither run `gh` nor read the login `gh` keeps.
+which lets it neither run `gh` nor read the login `gh` keeps. It also doesn't
+open the new-token page itself: *Copy the token page link* puts it on the
+clipboard instead.
 
 The token is written to your login Keychain under `net.hlnd.Cleared` and read
 back per request. It is never written to `UserDefaults`, never written to disk
